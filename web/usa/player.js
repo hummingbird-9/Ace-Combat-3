@@ -46,6 +46,7 @@
 
       const loader = document.createElement("script");
       loader.src = DATA + "loader.js";
+      loader.crossOrigin = "anonymous";
       loader.async = true;
       loader.onerror = () => {
         setStatus("Could not load the EmulatorJS runtime from its CDN.", "error");
