@@ -286,3 +286,8 @@ kbd { font: 500 14px/1 var(--font); border: 1px solid var(--rule); border-bottom
   button.play { font-size: 26px; padding: 14px 32px 14px 24px; }
   .screen-tools .status { margin: 0; text-align: left; }
 }
+
+/* USA release entry */
+.usa-edition-row { margin: -0.25rem 0 1rem; }
+.usa-edition { display: inline-flex; align-items: center; gap: .4rem; color: var(--accent, #a9bddb); text-decoration: none; font-size: .88rem; }
+.usa-edition:hover { text-decoration: underline; }
