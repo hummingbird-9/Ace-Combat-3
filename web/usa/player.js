@@ -33,7 +33,7 @@
       window.EJS_pathtodata = DATA;
       window.EJS_language = "en-US";
       window.EJS_biosUrl = "";
-      window.EJS_startOnLoaded = false;
+      window.EJS_startOnLoaded = true;
       window.EJS_color = "#9fb8dd";
       window.EJS_ready = () => {
         setStatus("Emulator ready. Use the on-screen Play button or a controller.", "ok");
