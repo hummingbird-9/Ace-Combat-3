@@ -1,0 +1,53 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #080c14;
+  color: #e8edf7;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #080c14; }
+body { min-height: 100vh; display: flex; flex-direction: column; }
+.topbar {
+  min-height: 72px; display: flex; align-items: center; gap: 24px;
+  padding: 12px clamp(14px, 3vw, 36px); border-bottom: 1px solid #202a39;
+  background: #0d1320;
+}
+.back { color: #9eacc2; text-decoration: none; font-size: 13px; white-space: nowrap; }
+.back:hover { color: #fff; }
+.heading { min-width: 0; flex: 1; text-align: center; }
+.eyebrow { color: #9cb4d7; font-size: 10px; letter-spacing: .18em; }
+h1 { margin: 2px 0 0; font-size: clamp(15px, 2vw, 20px); letter-spacing: .02em; }
+h1 span { color: #a8bad5; font-weight: 400; }
+button {
+  border: 1px solid #344258; border-radius: 7px; padding: 9px 13px;
+  background: #172235; color: #e8edf7; font: inherit; font-size: 12px; cursor: pointer;
+}
+button:hover { background: #22314a; border-color: #526987; }
+main { width: min(1500px, 100%); margin: 0 auto; padding: 16px clamp(10px, 2vw, 24px) 20px; flex: 1; }
+.statusline { min-height: 28px; display: flex; align-items: center; gap: 9px; color: #aebbd0; font-size: 12px; margin: 0 2px 10px; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: #71819a; }
+.status-dot.ok { background: #80c99c; box-shadow: 0 0 10px #80c99c55; }
+.status-dot.error { background: #e48b82; }
+#game-frame {
+  position: relative; width: 100%; min-height: 320px; height: min(76vh, 850px);
+  overflow: hidden; background: #000; border: 1px solid #263246; border-radius: 9px;
+}
+#game { position: absolute; inset: 0; width: 100%; height: 100%; }
+#game canvas { max-width: 100%; max-height: 100%; }
+.placeholder {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  justify-content: center; align-items: center; gap: 12px; padding: 28px;
+  text-align: center; background: radial-gradient(ellipse at 50% 42%, #1c2b43 0, #0a101b 54%, #05080e 100%);
+}
+.placeholder[hidden] { display: none; }
+.mark { color: #a8bad5; font-weight: 800; letter-spacing: .16em; font-size: 42px; }
+.placeholder h2 { margin: 0; font-size: 19px; font-weight: 600; letter-spacing: .08em; }
+.placeholder p { max-width: 520px; color: #aebbd0; line-height: 1.6; font-size: 13px; margin: 0; }
+.footnote { text-align: center; color: #73839b; font-size: 11px; margin: 12px 0 0; }
+@media (max-width: 620px) {
+  .topbar { gap: 10px; min-height: 64px; }
+  .back { font-size: 11px; }
+  h1 { font-size: 14px; }
+  .eyebrow { font-size: 8px; }
+  #game-frame { height: 68vh; border-radius: 6px; }
+}
